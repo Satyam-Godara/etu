@@ -1,0 +1,296 @@
+export const STUDIO_INFO = {
+  brand: 'ETU Studios',
+  legalName: 'ETU Motor Works & Studio',
+  tagline: 'Performance with Perfection',
+  address: 'Near H.B.R Chowk, Sector-61, Gurugram, Haryana 122102',
+  city: 'Gurugram',
+  email: 'Etumotorworks@gmail.com',
+  instagramHandle: '@etu_motor_works',
+  instagramUrl: 'https://www.instagram.com/etu_motor_works/',
+  rating: 4.5,
+  reviewCountLabel: '4.5 ★ Verified Studio Rating',
+  hours: 'Mon – Sun · 10:00 AM – 8:00 PM (Appointment Recommended)',
+  youtubeHandle: '@ETUStudio',
+  youtubeUrl: 'https://www.youtube.com/@ETUStudio',
+  desks: {
+    ppfAndPaint: {
+      label: 'PPF & Custom Paint Desk',
+      phones: ['+91 88004 34110', '+91 88004 54210'],
+    },
+    serviceAndPerformance: {
+      label: 'Service, Performance & Audio Desk',
+      phones: ['+91 90903 00072', '+91 90903 00073', '+91 90903 00074'],
+    },
+  },
+  mapEmbedUrl:
+    'https://www.google.com/maps?q=ETU+Motor+Works+%26+Studio,+Sector+61,+Gurugram,+Haryana+122102&output=embed',
+  mapDirectionsUrl:
+    'https://www.google.com/maps/search/?api=1&query=ETU+Motor+Works+%26+Studio,+Sector+61,+Gurugram,+Haryana+122102',
+};
+
+export const SEED_SERVICES = [
+  {
+    slug: 'tpu-ppf-shield',
+    name: 'Self-Healing TPU PPF',
+    category: 'Protection',
+    tagline: '200-Micron Optical Clarity & Stealth Matte Armor',
+    description:
+      'Dust-controlled cleanroom installation of hydrophobic, self-healing aliphatic TPU film with wrapped edges and zero-lift seam precision.',
+    warranty: 'Up to 10-Year Non-Yellowing Warranty',
+    turnaroundDays: 3,
+    basePriceInr: 75000,
+    highlights: [
+      'Edge-wrapped seamless panel coverage',
+      'Heat-activated swirl & micro-scratch healing',
+      'Gloss or Stealth Satin Matte conversion',
+    ],
+    deskPhone: '+91 88004 34110',
+  },
+  {
+    slug: 'custom-paint-restoration',
+    name: 'Custom Paint & Restoration',
+    category: 'Paint',
+    tagline: 'Booth-Baked OEM, Metallic & Bespoke Color Transformations',
+    description:
+      'Complete bare-metal prep, dent correction, and downdraft paint booth finishing for luxury sedans, SUVs, and full-body restorations.',
+    warranty: '5-Year Gloss & Color Depth Guarantee',
+    turnaroundDays: 7,
+    basePriceInr: 95000,
+    highlights: [
+      'Spectrophotometer OEM & custom color matching',
+      'Downdraft heated bake booth curing',
+      'Multi-stage wet-sand & mirror leveling',
+    ],
+    deskPhone: '+91 88004 54210',
+  },
+  {
+    slug: 'ceramic-paint-correction',
+    name: '3-Stage Correction & 10H Ceramic',
+    category: 'Detailing',
+    tagline: 'Swirl Removal, Optical Gloss & Extreme Hydrophobicity',
+    description:
+      'Precision rotary and dual-action paint correction measured by ultrasonic thickness gauges, locked in with dual-layer SiO2 ceramic.',
+    warranty: '5-Year Hydrophobic Coating Warranty',
+    turnaroundDays: 2,
+    basePriceInr: 28000,
+    highlights: [
+      'Ultrasonic clear-coat depth mapping',
+      '95%+ swirl, hologram & oxidation removal',
+      'Glass, caliper & wheel-face ceramic seal',
+    ],
+    deskPhone: '+91 88004 34110',
+  },
+  {
+    slug: 'red-carpet-vip-detail',
+    name: 'Red Carpet VIP Interior & Bay',
+    category: 'Detailing',
+    tagline: 'Steam Sanitization, Alcantara Care & Engine Bay Dress',
+    description:
+      'Signature ETU Studio Red Carpet treatment: pH-neutral leather conditioning, ozone cabin sterilization, and dressed engine bay.',
+    warranty: '6-Month Cabin Shield',
+    turnaroundDays: 1,
+    basePriceInr: 12000,
+    highlights: [
+      'Dry-steam vent & upholstery sterilization',
+      'Matte-finish UV leather & Alcantara protection',
+      'Safe-pressure engine bay degrease & dress',
+    ],
+    deskPhone: '+91 90903 00072',
+  },
+  {
+    slug: 'performance-stage-tuning',
+    name: 'Stage Performance & Exhausts',
+    category: 'Performance',
+    tagline: 'ECU Calibration, Valvetronic Exhausts & Carbon Aero',
+    description:
+      'Data-logged stage tuning, downpipes, valvetronic exhaust fabrication, and mechanical reliability diagnostics for German & exotic platforms.',
+    warranty: 'Hardware & Tune Support Included',
+    turnaroundDays: 2,
+    basePriceInr: 45000,
+    highlights: [
+      'Platform-specific Stage 1 / Stage 2 tuning',
+      'Valvetronic exhaust & intake upgrades',
+      'Complete mechanical health & OBD audit',
+    ],
+    deskPhone: '+91 90903 00073',
+  },
+  {
+    slug: 'bespoke-audio-damping',
+    name: 'Bespoke Audio & Acoustic Damping',
+    category: 'Audio',
+    tagline: 'DSP-Tuned Reference Sound & Multi-Layer Cabin Quiet',
+    description:
+      'OEM-integrated DSP amplifiers, component speaker upgrades, and multi-layer butyl-foam acoustic damping for a studio-quiet cabin.',
+    warranty: '2-Year Installation Craftsmanship Warranty',
+    turnaroundDays: 2,
+    basePriceInr: 32000,
+    highlights: [
+      'RTA microphone-calibrated DSP staging',
+      '4-door + floorpan acoustic resonance damping',
+      'Zero wire-cut OEM harness integration',
+    ],
+    deskPhone: '+91 90903 00074',
+  },
+];
+
+export const SEED_VIDEOS = [
+  {
+    videoId: 'GPD77I_tTDE',
+    title: 'We Gave This Dead Endeavour a SECOND LIFE!',
+    category: 'Restoration',
+    vehicle: 'Ford Endeavour',
+    summary: 'Full mechanical revival, bodywork restoration, and fresh studio paint transformation.',
+  },
+  {
+    videoId: 'kNSMz5HH3uo',
+    title: 'Big Names With Cheap Products & Craftsmanship Results In This',
+    category: 'PPF & Paint',
+    vehicle: 'Luxury Inspection',
+    summary: 'Why proper prep, genuine TPU film, and cleanroom edges matter over cheap shortcuts.',
+  },
+  {
+    videoId: 'WW8kxtVi6Bs',
+    title: 'Ford Endeavour Ke Saath Yeh Kya Kar Diya?',
+    category: 'Restoration',
+    vehicle: 'Ford Endeavour',
+    summary: 'Deep-dive workshop teardown uncovering poor prior bodywork and fixing it right.',
+  },
+  {
+    videoId: '80n4dvDurVk',
+    title: 'Porsche Ki Choti Si Problem Ban Gayi Bada Nuksaan',
+    category: 'Performance',
+    vehicle: 'Porsche',
+    summary: 'Precision German diagnostics and preventive engineering at ETU Motor Works.',
+  },
+  {
+    videoId: 'bYQh6EUJxa0',
+    title: 'This Small Issue & Complete 2.2L Engine Seized Of Mahindra Thar',
+    category: 'Performance',
+    vehicle: 'Mahindra Thar 2.2L',
+    summary: 'Root-cause mechanical forensics and engine bay rebuild documentation.',
+  },
+  {
+    videoId: 'm8ph7OKWZOM',
+    title: 'Ek Chori Ki Gaddi Ne Yeh Sab Kand Kar Dia',
+    category: 'Workshop Vlog',
+    vehicle: 'Multi-Car Studio',
+    summary: 'Behind-the-scenes look at complex diagnostics and studio bay operations in Gurugram.',
+  },
+];
+
+export const SEED_REVIEWS = [
+  {
+    author: 'Raghavendra Singhania',
+    location: 'Gurugram, Haryana',
+    vehicle: 'Porsche Cayenne',
+    serviceTag: 'Stealth TPU PPF + Ceramic',
+    rating: 5,
+    comment:
+      'Took my Cayenne straight from delivery to Sector 61. Zero visible edges, crisp matte finish, and the team shared daily bay updates.',
+    source: 'Google Verified',
+    dateLabel: '2 weeks ago',
+  },
+  {
+    author: 'Kabir Malhotra',
+    location: 'South Delhi, NCR',
+    vehicle: 'Ford Endeavour 3.2',
+    serviceTag: 'Full Custom Paint & Restoration',
+    rating: 5,
+    comment:
+      'Their paint booth finish rivals factory OEM. They fixed years of panel waves and gave my Endeavour a brand-new lease on life.',
+    source: 'YouTube Client',
+    dateLabel: '1 month ago',
+  },
+  {
+    author: 'Aarav Deshmukh',
+    location: 'Mumbai, Maharashtra',
+    vehicle: 'Toyota Fortuner Legender',
+    serviceTag: 'Matte Black PPF + Blackout',
+    rating: 5,
+    comment:
+      'Shipped my Fortuner on a flatbed from Mumbai after watching their @ETUStudio builds. The stealth matte wrap and caliper finish are flawless.',
+    source: 'Pan-India Concierge',
+    dateLabel: '3 weeks ago',
+  },
+  {
+    author: 'Pranav Gowda',
+    location: 'Bengaluru, Karnataka',
+    vehicle: 'BMW M340i',
+    serviceTag: 'Stage Tuning + 10H Ceramic',
+    rating: 5,
+    comment:
+      'Worth sending the car up from Bengaluru. Rare to find a studio that understands both German stage tuning and cleanroom detailing.',
+    source: 'Pan-India Concierge',
+    dateLabel: '1 month ago',
+  },
+  {
+    author: 'Harshvardhan Rathore',
+    location: 'Jaipur, Rajasthan',
+    vehicle: 'Mercedes-Benz G-Wagon',
+    serviceTag: '200μm Gloss PPF + Audio',
+    rating: 4,
+    comment:
+      'Top-notch craftsmanship on tricky G-Class hinges and trims. Acoustic damping made Jaipur–Delhi highway runs noticeably quieter.',
+    source: 'Studio Verified',
+    dateLabel: '2 months ago',
+  },
+  {
+    author: 'Simranjeet Gill',
+    location: 'Chandigarh, Punjab',
+    vehicle: 'Mahindra Thar 4x4',
+    serviceTag: 'Restoration + Red Carpet Detail',
+    rating: 5,
+    comment:
+      'Drove down from Chandigarh for a complete interior and paint revival. Transparent bay tracking and zero shortcuts.',
+    source: 'Justdial Verified',
+    dateLabel: '2 months ago',
+  },
+];
+
+export const SEED_BOOKINGS = [
+  {
+    trackingCode: 'ETU-2026-041',
+    customerName: 'Aarav Khanna',
+    phone: '+91 98110 XXXXX',
+    vehicleModel: 'Porsche 911 Carrera',
+    vehicleClass: 'Supercar / Exotic',
+    selectedServices: ['Self-Healing TPU PPF', 'Red Carpet VIP Interior & Bay'],
+    carePlan: 'Track & Exotic Pass',
+    estimatedTotalInr: 142000,
+    preferredDate: '2026-12-14',
+    currentStage: 4,
+    stageLabel: 'IR Curing & Edge Wrap Inspection',
+    bayNumber: 'Bay 01 — Dust-Free PPF Cleanroom',
+    notes: 'Full body 200-micron Stealth PPF + caliper ceramic.',
+  },
+  {
+    trackingCode: 'ETU-2026-042',
+    customerName: 'Siddharth Mehta',
+    phone: '+91 98730 XXXXX',
+    vehicleModel: 'Ford Endeavour 4x4',
+    vehicleClass: 'Luxury SUV',
+    selectedServices: ['Custom Paint & Restoration', '3-Stage Correction & 10H Ceramic'],
+    carePlan: 'One-Time Studio Build',
+    estimatedTotalInr: 138000,
+    preferredDate: '2026-12-12',
+    currentStage: 3,
+    stageLabel: 'Downdraft Booth Base & Clear Coat',
+    bayNumber: 'Bay 03 — Heated Paint Booth',
+    notes: 'Bespoke metallic grey conversion.',
+  },
+  {
+    trackingCode: 'ETU-2026-043',
+    customerName: 'Devansh Kapoor',
+    phone: '+91 99102 XXXXX',
+    vehicleModel: 'BMW M340i xDrive',
+    vehicleClass: 'Sedan / Hatch',
+    selectedServices: ['Stage Performance & Exhausts', '3-Stage Correction & 10H Ceramic'],
+    carePlan: 'Red Carpet Annual Pass',
+    estimatedTotalInr: 79000,
+    preferredDate: '2026-12-13',
+    currentStage: 5,
+    stageLabel: 'Quality Audit Complete — Ready for Handover',
+    bayNumber: 'Bay 04 — Performance & Dyno Prep',
+    notes: 'Stage 1 calibration + valvetronic exhaust + 10H topcoat.',
+  },
+];

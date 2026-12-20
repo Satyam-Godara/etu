@@ -1,0 +1,152 @@
+@import "tailwindcss";
+
+@theme {
+  --color-zinc-950: #121212;
+  --color-zinc-900: #1c1c1c;
+  --color-zinc-800: #2a2a2a;
+  --color-zinc-700: #3a3a3a;
+  --color-zinc-500: #71717a;
+  --color-zinc-400: #a1a1aa;
+  --color-zinc-300: #d4d4d8;
+  --color-zinc-200: #e4e4e7;
+  --color-zinc-100: rgba(255, 255, 255, 0.87);
+
+  /* ETU Brand Orange Palette (sampled from logo #e27839) */
+  --color-rose-300: #f0a375;
+  --color-rose-400: #e88c54;
+  --color-rose-500: #e27839;
+  --color-rose-600: #cc6123;
+}
+
+@layer base {
+  :root {
+    color-scheme: dark;
+    --font-display: 'Space Grotesk', system-ui, sans-serif;
+    --font-sans: 'Plus Jakarta Sans', system-ui, sans-serif;
+    --font-mono: 'JetBrains Mono', monospace;
+  }
+
+  html.light {
+    color-scheme: light;
+    /* Smooth, eye-friendly warm showroom surfaces (zero harsh glare) */
+    --color-zinc-950: #f3f2ee;
+    --color-zinc-900: #fbfaf8;
+    --color-zinc-800: #e4e2da;
+    --color-zinc-700: #cfccc2;
+    --color-zinc-500: #6e6d68;
+    --color-zinc-400: #55544f;
+    --color-zinc-300: #3d3c38;
+    --color-zinc-200: #2c2b29;
+    --color-zinc-100: #1e1e1c;
+
+    /* Deep, readable accent tones for light backgrounds */
+    --color-rose-300: #9a3e0d;
+    --color-rose-400: #b84c12;
+    --color-rose-500: #c8581c;
+    --color-rose-600: #b84c12;
+    --color-emerald-300: #047857;
+    --color-emerald-400: #047857;
+    --color-amber-300: #b45309;
+    --color-amber-400: #b45309;
+    --color-amber-500: #b45309;
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: var(--color-zinc-950);
+    color: var(--color-zinc-100);
+    overflow-x: clip;
+    transition: background-color 0.25s ease, color 0.25s ease;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4,
+  .font-display {
+    font-family: var(--font-display);
+  }
+
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+/* Modern Web Guidance: :user-invalid validation only after interaction */
+input:user-invalid,
+select:user-invalid,
+textarea:user-invalid {
+  border-color: #e27839;
+  box-shadow: 0 0 0 1px rgba(226, 120, 57, 0.35);
+}
+
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #e27839;
+  outline-offset: 2px;
+}
+
+/* Native <dialog> top-layer backdrop */
+dialog::backdrop {
+  background: rgba(18, 18, 18, 0.82);
+  backdrop-filter: blur(8px);
+}
+
+/* Hide scrollbars on horizontal carousels while preserving scroll/swipe */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* ETU Theme-Matched Custom Scrollbar (Dark & Light Mode) */
+html {
+  scrollbar-width: thin;
+  scrollbar-color: #e27839 #121212;
+}
+
+html.light {
+  scrollbar-color: #c8581c #f3f2ee;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--color-zinc-950);
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: #3a3a3a;
+  border-radius: 9999px;
+  border: 2px solid var(--color-zinc-950);
+  transition: background-color 0.2s ease;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: #e27839;
+}
+
+::-webkit-scrollbar-thumb:active {
+  background-color: #cc6123;
+}
+
+html.light ::-webkit-scrollbar-thumb {
+  background-color: #cfccc2;
+  border: 2px solid #f3f2ee;
+}
+
+html.light ::-webkit-scrollbar-thumb:hover {
+  background-color: #c8581c;
+}
+
+html.light ::-webkit-scrollbar-thumb:active {
+  background-color: #b84c12;
+}
