@@ -169,7 +169,7 @@ export default function Hero({ studio }) {
                     {showBar && (
                       <div
                         aria-hidden="true"
-                        className="absolute -top-6 -bottom-2 z-20 w-1 bg-white shadow-[0_0_20px_5px_rgba(255,255,255,0.85)]"
+                        className="absolute -top-6 -bottom-2 z-20 w-1 bg-white shadow-[10px_0_20px_10px_rgba(255,255,255,0.75)]"
                         style={{
                           left: `${barLeftPercent}%`,
                         }}
@@ -183,10 +183,11 @@ export default function Hero({ studio }) {
                 </div>
 
                 {/* Minimal Booth Status Pill */}
-                <div className="absolute right-4 bottom-4 left-4 flex items-center justify-between text-xs text-white">
-                  <span className="rounded-full bg-black/60 px-3 py-1 backdrop-blur">
+                <div className="absolute right-4 bottom-0 left-4 flex items-center justify-between text-xs text-white">
+                  {/* <span className="rounded-full bg-black/60 px-3 py-1 backdrop-blur">
                     Bay 01 · White Showroom Booth
-                  </span>
+                  </span> */}
+                  <span></span>
                   <span className="rounded-full bg-black/60 px-3 py-1 font-mono backdrop-blur">
                     {Math.round(wipeEased * 100)}% PPF
                   </span>
