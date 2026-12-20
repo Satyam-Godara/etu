@@ -1,14 +1,11 @@
 {
-  "name": "etu-studios-mern",
+  "name": "etu-studios-web",
   "version": "1.0.0",
   "private": true,
-  "description": "ETU Studios Gurugram — New-Gen SaaS Automotive Detailing & Studio OS (MERN Stack)",
+  "description": "ETU Motor Works & Studio — Performance with Perfection (React + Vite Frontend)",
   "scripts": {
-    "dev": "concurrently \"npm --prefix server run dev\" \"npm --prefix client run dev\"",
+    "dev": "npm --prefix client run dev",
     "build": "npm --prefix client run build",
-    "start": "npm --prefix server start"
-  },
-  "devDependencies": {
-    "concurrently": "^9.1.2"
+    "preview": "npm --prefix client run preview"
   }
 }

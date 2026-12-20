@@ -7,11 +7,11 @@ export const STUDIO_INFO = {
   email: 'Etumotorworks@gmail.com',
   instagramHandle: '@etu_motor_works',
   instagramUrl: 'https://www.instagram.com/etu_motor_works/',
+  youtubeHandle: '@ETUStudio',
+  youtubeUrl: 'https://www.youtube.com/@ETUStudio',
   rating: 4.5,
   reviewCountLabel: '4.5 ★ Verified Studio Rating',
   hours: 'Mon – Sun · 10:00 AM – 8:00 PM (Appointment Recommended)',
-  youtubeHandle: '@ETUStudio',
-  youtubeUrl: 'https://www.youtube.com/@ETUStudio',
   desks: {
     ppfAndPaint: {
       label: 'PPF & Custom Paint Desk',
@@ -28,20 +28,20 @@ export const STUDIO_INFO = {
     'https://www.google.com/maps/search/?api=1&query=ETU+Motor+Works+%26+Studio,+Sector+61,+Gurugram,+Haryana+122102',
 };
 
-export const SEED_SERVICES = [
+export const DEMO_SERVICES = [
   {
     slug: 'tpu-ppf-shield',
     name: 'Self-Healing TPU PPF',
     category: 'Protection',
     tagline: '200-Micron Optical Clarity & Stealth Matte Armor',
     description:
-      'Dust-controlled cleanroom installation of hydrophobic, self-healing aliphatic TPU film with wrapped edges and zero-lift seam precision.',
+      'Dust-controlled cleanroom installation of hydrophobic, self-healing aliphatic TPU film with wrapped edges and zero glue marks.',
     warranty: 'Up to 10-Year Non-Yellowing Warranty',
     turnaroundDays: 3,
     basePriceInr: 75000,
     highlights: [
       'Edge-wrapped seamless panel coverage',
-      'Heat-activated swirl & micro-scratch healing',
+      'Zero glue marks & residue-free removal',
       'Gloss or Stealth Satin Matte conversion',
     ],
     deskPhone: '+91 88004 34110',
@@ -101,15 +101,15 @@ export const SEED_SERVICES = [
     slug: 'performance-stage-tuning',
     name: 'Stage Performance & Exhausts',
     category: 'Performance',
-    tagline: 'ECU Calibration, Valvetronic Exhausts & Carbon Aero',
+    tagline: 'ECU/TCU Calibration, Valvetronic Exhausts & Carbon Aero',
     description:
-      'Data-logged stage tuning, downpipes, valvetronic exhaust fabrication, and mechanical reliability diagnostics for German & exotic platforms.',
+      'Data-logged stage tuning, downpipes, valvetronic exhaust fabrication, and mechanical reliability diagnostics for SUVs & exotics.',
     warranty: 'Hardware & Tune Support Included',
     turnaroundDays: 2,
     basePriceInr: 45000,
     highlights: [
-      'Platform-specific Stage 1 / Stage 2 tuning',
-      'Valvetronic exhaust & intake upgrades',
+      'Verified Stage 1 / 2 / 3 ECU & TCU tuning',
+      'Valvetronic exhaust & intercooler upgrades',
       'Complete mechanical health & OBD audit',
     ],
     deskPhone: '+91 90903 00073',
@@ -120,7 +120,7 @@ export const SEED_SERVICES = [
     category: 'Audio',
     tagline: 'DSP-Tuned Reference Sound & Multi-Layer Cabin Quiet',
     description:
-      'OEM-integrated DSP amplifiers, component speaker upgrades, and multi-layer butyl-foam acoustic damping for a studio-quiet cabin.',
+      'OEM-integrated Audison DSP amplifiers, component speaker upgrades, and multi-layer butyl-foam acoustic damping for a studio-quiet cabin.',
     warranty: '2-Year Installation Craftsmanship Warranty',
     turnaroundDays: 2,
     basePriceInr: 32000,
@@ -133,7 +133,7 @@ export const SEED_SERVICES = [
   },
 ];
 
-export const SEED_VIDEOS = [
+export const DEMO_VIDEOS = [
   {
     videoId: 'GPD77I_tTDE',
     title: 'We Gave This Dead Endeavour a SECOND LIFE!',
@@ -174,23 +174,25 @@ export const SEED_VIDEOS = [
     title: 'Ek Chori Ki Gaddi Ne Yeh Sab Kand Kar Dia',
     category: 'Workshop Vlog',
     vehicle: 'Multi-Car Studio',
-    summary: 'Behind-the-scenes look at complex diagnostics and studio bay operations in Gurugram.',
+    summary: 'Behind-the-scenes look at complex diagnostics and studio bay operations.',
   },
 ];
 
-export const SEED_REVIEWS = [
+export const DEMO_REVIEWS = [
   {
+    _id: 'rev-1',
     author: 'Raghavendra Singhania',
     location: 'Gurugram, Haryana',
     vehicle: 'Porsche Cayenne',
     serviceTag: 'Stealth TPU PPF + Ceramic',
     rating: 5,
     comment:
-      'Took my Cayenne straight from delivery to Sector 61. Zero visible edges, crisp matte finish, and the team shared daily bay updates.',
+      'Took my Cayenne straight from delivery to ETU. Zero visible edges, crisp matte finish, and the team shared daily bay updates.',
     source: 'Google Verified',
     dateLabel: '2 weeks ago',
   },
   {
+    _id: 'rev-2',
     author: 'Kabir Malhotra',
     location: 'South Delhi, NCR',
     vehicle: 'Ford Endeavour 3.2',
@@ -202,6 +204,7 @@ export const SEED_REVIEWS = [
     dateLabel: '1 month ago',
   },
   {
+    _id: 'rev-3',
     author: 'Aarav Deshmukh',
     location: 'Mumbai, Maharashtra',
     vehicle: 'Toyota Fortuner Legender',
@@ -213,6 +216,7 @@ export const SEED_REVIEWS = [
     dateLabel: '3 weeks ago',
   },
   {
+    _id: 'rev-4',
     author: 'Pranav Gowda',
     location: 'Bengaluru, Karnataka',
     vehicle: 'BMW M340i',
@@ -224,6 +228,7 @@ export const SEED_REVIEWS = [
     dateLabel: '1 month ago',
   },
   {
+    _id: 'rev-5',
     author: 'Harshvardhan Rathore',
     location: 'Jaipur, Rajasthan',
     vehicle: 'Mercedes-Benz G-Wagon',
@@ -235,6 +240,7 @@ export const SEED_REVIEWS = [
     dateLabel: '2 months ago',
   },
   {
+    _id: 'rev-6',
     author: 'Simranjeet Gill',
     location: 'Chandigarh, Punjab',
     vehicle: 'Mahindra Thar 4x4',
@@ -247,23 +253,25 @@ export const SEED_REVIEWS = [
   },
 ];
 
-export const SEED_BOOKINGS = [
+export const DEMO_BOOKINGS = [
   {
+    _id: 'bk-1',
     trackingCode: 'ETU-2026-041',
     customerName: 'Aarav Khanna',
     phone: '+91 98110 XXXXX',
-    vehicleModel: 'Porsche 911 Carrera',
-    vehicleClass: 'Supercar / Exotic',
-    selectedServices: ['Self-Healing TPU PPF', 'Red Carpet VIP Interior & Bay'],
+    vehicleModel: 'Toyota Fortuner Legender',
+    vehicleClass: 'Luxury SUV',
+    selectedServices: ['Self-Healing TPU PPF', 'Stage Performance & Exhausts'],
     carePlan: 'Track & Exotic Pass',
     estimatedTotalInr: 142000,
     preferredDate: '2026-12-14',
     currentStage: 4,
-    stageLabel: 'IR Curing & Edge Wrap Inspection',
+    stageLabel: 'IR Curing & Edge Inspection',
     bayNumber: 'Bay 01 — Dust-Free PPF Cleanroom',
-    notes: 'Full body 200-micron Stealth PPF + caliper ceramic.',
+    notes: 'Full body 200-micron Stealth Matte PPF + caliper paint.',
   },
   {
+    _id: 'bk-2',
     trackingCode: 'ETU-2026-042',
     customerName: 'Siddharth Mehta',
     phone: '+91 98730 XXXXX',
@@ -274,11 +282,12 @@ export const SEED_BOOKINGS = [
     estimatedTotalInr: 138000,
     preferredDate: '2026-12-12',
     currentStage: 3,
-    stageLabel: 'Downdraft Booth Base & Clear Coat',
+    stageLabel: 'Booth / Cleanroom Application',
     bayNumber: 'Bay 03 — Heated Paint Booth',
     notes: 'Bespoke metallic grey conversion.',
   },
   {
+    _id: 'bk-3',
     trackingCode: 'ETU-2026-043',
     customerName: 'Devansh Kapoor',
     phone: '+91 99102 XXXXX',
@@ -292,5 +301,21 @@ export const SEED_BOOKINGS = [
     stageLabel: 'Quality Audit Complete — Ready for Handover',
     bayNumber: 'Bay 04 — Performance & Dyno Prep',
     notes: 'Stage 1 calibration + valvetronic exhaust + 10H topcoat.',
+  },
+];
+
+export const DEMO_INQUIRIES = [
+  {
+    _id: 'inq-1',
+    name: 'Rohan Malhotra',
+    phone: '+91 98114 XXXXX',
+    email: 'rohan@example.com',
+    vehicle: 'Toyota Fortuner 4x4',
+    vehicleClass: 'Luxury SUV',
+    selectedServices: ['Self-Healing TPU PPF', 'Stage Performance & Exhausts'],
+    desk: 'Service, Performance & Audio',
+    message: 'Looking for Stealth Matte PPF and Stage 2 tune callback.',
+    status: 'Received',
+    createdAt: '2026-12-20T10:15:00.000Z',
   },
 ];

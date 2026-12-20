@@ -11,18 +11,22 @@ import VideoShowcase from './components/VideoShowcase';
 import ReviewsSection from './components/ReviewsSection';
 import ContactLocationSection from './components/ContactLocationSection';
 import AdminDashboard from './components/AdminDashboard';
+import {
+  ConfiguratorSkeleton,
+  CardsGridSkeleton,
+  ContactSkeleton,
+} from './components/SectionSkeletons';
 import { api } from './lib/api';
 
 export default function App() {
   const [studio, setStudio] = useState(null);
-  const [services, setServices] = useState([]);
-  const [videos, setVideos] = useState([]);
-  const [reviews, setReviews] = useState([]);
+  const [services, setServices] = useState(null);
+  const [videos, setVideos] = useState(null);
+  const [reviews, setReviews] = useState(null);
   const [activeTrackingCode, setActiveTrackingCode] = useState('');
   const [pathname, setPathname] = useState(() =>
     typeof window !== 'undefined' ? window.location.pathname.replace(/\/+$/, '') || '/' : '/'
   );
-  const [loading, setLoading] = useState(true);
   const [theme, setTheme] = useState(() => {
     if (typeof window !== 'undefined') {
       return localStorage.getItem('etu-theme') || 'dark';
@@ -64,26 +68,10 @@ export default function App() {
 
   useEffect(() => {
     let mounted = true;
-    async function loadInitial() {
-      try {
-        const [studioData, servicesData, videosData, reviewsData] = await Promise.all([
-          api.getStudio(),
-          api.getServices(),
-          api.getVideos(),
-          api.getReviews(),
-        ]);
-        if (!mounted) return;
-        setStudio(studioData);
-        setServices(servicesData);
-        setVideos(videosData);
-        setReviews(reviewsData);
-      } catch (err) {
-        console.error('Failed to load studio data:', err);
-      } finally {
-        if (mounted) setLoading(false);
-      }
-    }
-    loadInitial();
+    api.getStudio().then((data) => mounted && setStudio(data));
+    api.getServices().then((data) => mounted && setServices(data));
+    api.getVideos().then((data) => mounted && setVideos(data));
+    api.getReviews().then((data) => mounted && setReviews(data));
     return () => {
       mounted = false;
     };
@@ -120,43 +108,63 @@ export default function App() {
             </button>
           </section>
         ) : isAdminView ? (
-          <AdminDashboard services={services} />
+          <AdminDashboard services={services || []} />
         ) : (
           <>
             <Hero studio={studio} />
             <ImpactStatsSection />
+            <RevealOnScroll>
+              <WhyEtuSection />
+            </RevealOnScroll>
 
-            {loading ? (
-              <div className="mx-auto max-w-[90rem] px-4 py-20 text-center text-sm text-zinc-400">
-                Loading ETU Studio...
-              </div>
+            {services === null ? (
+              <ConfiguratorSkeleton />
             ) : (
-              <>
-                <RevealOnScroll>
-                  <WhyEtuSection />
-                </RevealOnScroll>
-                <RevealOnScroll delay={50}>
-                  <StudioConfigurator services={services} />
-                </RevealOnScroll>
-                <RevealOnScroll delay={50}>
-                  <LiveBayTracker activeTrackingCode={activeTrackingCode} />
-                </RevealOnScroll>
-                <RevealOnScroll delay={50}>
-                  <ServicesSection services={services} />
-                </RevealOnScroll>
-                <RevealOnScroll delay={50}>
-                  <VideoShowcase videos={videos} />
-                </RevealOnScroll>
-                <RevealOnScroll delay={50}>
-                  <ReviewsSection
-                    reviews={reviews}
-                    onReviewAdded={(newRev) => setReviews((prev) => [newRev, ...prev])}
-                  />
-                </RevealOnScroll>
-                <RevealOnScroll delay={50}>
-                  <ContactLocationSection studio={studio} />
-                </RevealOnScroll>
-              </>
+              <RevealOnScroll delay={40}>
+                <StudioConfigurator
+                  services={services}
+                  onBooked={(code) => setActiveTrackingCode(code)}
+                />
+              </RevealOnScroll>
+            )}
+
+            <RevealOnScroll delay={40}>
+              <LiveBayTracker activeTrackingCode={activeTrackingCode} />
+            </RevealOnScroll>
+
+            {services === null ? (
+              <CardsGridSkeleton count={3} label="Loading studio services" />
+            ) : (
+              <RevealOnScroll delay={40}>
+                <ServicesSection services={services} />
+              </RevealOnScroll>
+            )}
+
+            {videos === null ? (
+              <CardsGridSkeleton count={3} label="Loading studio YouTube builds" />
+            ) : (
+              <RevealOnScroll delay={40}>
+                <VideoShowcase videos={videos} />
+              </RevealOnScroll>
+            )}
+
+            {reviews === null ? (
+              <CardsGridSkeleton count={3} label="Loading client reviews" />
+            ) : (
+              <RevealOnScroll delay={40}>
+                <ReviewsSection
+                  reviews={reviews}
+                  onReviewAdded={(newRev) => setReviews((prev) => [newRev, ...(prev || [])])}
+                />
+              </RevealOnScroll>
+            )}
+
+            {studio === null ? (
+              <ContactSkeleton />
+            ) : (
+              <RevealOnScroll delay={40}>
+                <ContactLocationSection studio={studio} />
+              </RevealOnScroll>
             )}
           </>
         )}
